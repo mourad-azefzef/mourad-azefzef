@@ -8,7 +8,7 @@ I enjoy developing mobile applications, backend systems and exploring the world 
 
 ## 🎯 Open to opportunities
 
-Final-year student at ISET Charguia (graduating in 2027), I'm looking for a **3-month PFE (end-of-studies internship)** in embedded systems, IoT and mobile development.
+Final-year student at ISET Charguia (graduating in 2027), I'm looking for a **4-month PFE (end-of-studies internship)** in embedded systems, IoT and mobile development.
 
 ## 🚀 Featured Projects
 
