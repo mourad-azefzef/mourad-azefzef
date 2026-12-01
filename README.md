@@ -51,9 +51,8 @@ A monitoring system for a technical room: an ESP32 sends sensor data over MQTT t
 ## 📫 Contact Me
 
 - 💼 [LinkedIn](https://www.linkedin.com/in/mourad-azefzef/)
-- 💻 [GitHub](https://github.com/mourad-azefzef)
 - 📧 [Email](mailto:mouradazefzef11@gmail.com)
-- 🪪 [my CV](CV_Mourad_Azefzef.pdf) 
+
 
 ---
 
