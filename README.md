@@ -6,6 +6,10 @@ I'm passionate about software development, embedded systems and building practic
 
 I enjoy developing mobile applications, backend systems and exploring the world of microcontrollers and connected devices.
 
+## 🎯 Open to opportunities
+
+Final-year student at ISET Charguia (graduating in 2027), I'm looking for a **3-month PFE (end-of-studies internship)** in embedded systems, IoT and mobile development.
+
 ## 🚀 Featured Projects
 
 ### 📚 StudyApp
@@ -49,6 +53,7 @@ A monitoring system for a technical room: an ESP32 sends sensor data over MQTT t
 - 💼 [LinkedIn](https://www.linkedin.com/in/mourad-azefzef/)
 - 💻 [GitHub](https://github.com/mourad-azefzef)
 - 📧 [Email](mailto:mouradazefzef11@gmail.com)
+- 🪪 [my CV](CV_Mourad_Azefzef.pdf) 
 
 ---
 
