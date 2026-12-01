@@ -15,6 +15,13 @@ A study management application that helps users organize study sessions and trac
 
 **Technologies:** Flutter & Dart, C# & ASP.NET Core 8, PostgreSQL & Entity Framework Core, Docker & SignalR
 
+### 📝 QCMTeacher
+[View QCMTeacher on GitHub](https://github.com/mourad-azefzef/QCMTeacher)
+
+A mobile application for creating and managing multiple-choice quizzes (QCM) for teachers.
+
+**Technologies:** Flutter & Dart
+
 ### 🌱 Smart Soil & Water Analyzer
 [View project on GitHub](https://github.com/mourad-azefzef/Smart_Soil_Water_Analyzer)
 
